@@ -1,0 +1,106 @@
+/* .parent {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 100px 100px;
+    gap: 10px;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+.child {
+    background: orange;
+    text-align: center;
+    line-height: 100px;
+    font-weight: bold;
+}
+
+.parent-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 100px 100px 100px 100px 100px;
+    gap: 11px;
+    background: black;
+    padding: 11px;
+}
+
+.child-1 {
+    background: white;
+    text-align: center;
+    line-height: 101px;
+    font-weight: bold;
+    background-image: url(bitcoin.png);
+    background-size: contain;
+}
+
+.parent-2 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 100px 100px;
+    gap: 12px;
+    background: gold;
+    padding: 12px;
+}
+
+.parent-2 img {
+    width: 100px;
+    height: 100px;
+} 
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.step-parent {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 60px 60px 60px 60px;
+    width: 400px;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+    width: 392px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    border-radius: 25px;
+    font-size: 25px;
+}
+
+input, button {
+    padding: 25px;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.plus {
+    grid-column-start: 4;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+.step-parent button {
+    border-radius: 25px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+.input {
+    padding: 40px;
+    border-radius: 25px;
+    background-color: #88888833;
+}
